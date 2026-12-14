@@ -7,4 +7,4 @@
 | `05_cat_dog_assignment.ipynb` | 과제: CNN으로 고양이·개 분류, 학습 곡선과 예측 확인 |
 | `04_segmentation_unet.ipynb` | U-Net 세그멘테이션, 클래스별 IoU 계산 |
 | `07_data_augmentation.ipynb` | 반전·밝기·대비·회전 등 증강 조건을 바꾸며 결과 비교 |
-| `08_rnn.ipynb` | RNN으로 시계열·문장 다루기 |
+| `08_rnn.ipynb` | RNN 실습 |
