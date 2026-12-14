@@ -1,4 +1,4 @@
-# School Coursework
+# School
 
 AI컴퓨터공학 전공 수업과 학부 연구생 스터디에서 작성한 코드를 모은 저장소입니다.
 
