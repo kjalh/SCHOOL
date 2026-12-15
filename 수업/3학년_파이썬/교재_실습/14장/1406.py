@@ -1,0 +1,58 @@
+import pygame
+
+pygame.init()
+
+display = pygame.display.set_mode((800,600))
+
+myfont = pygame.font.SysFont('Comic Sans MS', 30)
+
+score = 0
+
+player = pygame.image.load("spaceship.png")
+
+playerX, playerY, playerDx, playerDy = 400, 550, 0, 0
+
+alien = pygame.image.load("alien.png")
+alienX, alienY, alienDx, alienDy = 0, 10, 0.1, 0.1
+
+missile = pygame.image.load('missile.png')
+missileX, missileY, missileDx, missileDy = 0, 1000, 0, 0.1
+
+missileState = "hidden"
+
+running = True
+while running:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT:
+            running = False
+        if event.type == pygame.KEYDOWN:
+            if event.key == pygame.K_LEFT: playerDx = -0.1
+            if event.key == pygame.K_RIGHT: playerDx = 0.1
+            if event.key == pygame.K_SPACE:
+                if missileState == "hidden":
+                    missileState = "fire"
+                    missileX, missileY = playerX, playerY
+        if event.type == pygame.KEYUP:
+            playerDx = 0
+    playerX += playerDx
+
+    alienX += alienDx
+    if alienX <= 0 or alienX > 750:
+        alienDx *= -1
+        alienY += 30
+
+    if missileY <=0:
+        missileY = 1000
+        missileState = "hidden"
+
+    if missileState == "fire":
+        missileY -= missileDy
+        
+    
+    display.fill((0,0,0))
+    display.blit(player, (playerX, playerY))
+    display.blit(alien, (alienX, alienY))
+    display.blit(missile, (missileX, missileY))
+    pygame.display.update()
+    
+pygame.quit()

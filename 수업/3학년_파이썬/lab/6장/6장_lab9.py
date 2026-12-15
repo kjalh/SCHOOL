@@ -1,0 +1,9 @@
+import turtle
+t=turtle.Turtle()
+t.shape("turtle")
+
+i=0
+while i<5:
+    t.forward(100)
+    t.left(144)
+    i += 1
