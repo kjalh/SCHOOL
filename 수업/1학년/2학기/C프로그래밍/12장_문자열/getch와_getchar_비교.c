@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <conio.h>
 
-int main(void)			  // 교수님은 _ 없어도 되는데 나는 _ 없으면 에러남
+int main(void)			  // _ 없이 쓰면 에러가 나서 _getch로 씀
 {
 	char a;
 
