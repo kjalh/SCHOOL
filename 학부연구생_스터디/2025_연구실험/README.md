@@ -8,3 +8,5 @@
 | `PUnet.ipynb` | U-Net 학습과 예측 결과 비교 |
 | `AI허브.ipynb` | AI허브 데이터 불러오기·확인 |
 | `9장_연구노트.ipynb` | 연구노트용 실습 |
+| `PUnet_손실함수_실험.ipynb` | Focal·가중 BCE·Dice 손실 함수 구현, AdamW로 과적합 줄이기. 학습 20장·테스트 10장만 쓴 시험 실행 |
+| `CIFAR10_데이터증강.ipynb` | CIFAR-10 CNN에 이미지 증강 적용 (학습 중간에 멈춘 기록) |
